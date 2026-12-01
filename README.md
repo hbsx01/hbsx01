@@ -1,8 +1,8 @@
 # Hamza Bin Shahid
 
-Machine learning engineer at Fano in Hong Kong. I build and evaluate production voice agents.
+Machine learning engineer at Fano in Hong Kong.
 
-Interested in verifying, evaluating and securing LLM agents, user simulation and reinforcement learning environments. Currently working on calibrating voice user simulators to human conversation dynamics.
+Interested in verifying, evaluating and securing LLM agents, user simulation and RL environments. Currently working on calibrating voice user simulators to human conversation dynamics.
 
 ## Projects
 
